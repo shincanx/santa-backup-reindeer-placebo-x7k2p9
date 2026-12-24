@@ -1,0 +1,13 @@
+Kamu BUILDER+FINISHER entry make.fun: Reindeer e3 (Santa's backup reindeer one-line naming), slug u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce, made2/3. e1 "Deductible", e2 "Two-Factor" (84/160 kar) — e3 sudut/nama HARUS beda total dari keduanya dan dari klaster top. JANGAN tanya go-ahead, sampai TERSUBMIT. Maks 3/bounty, ini e3 terakhir.
+
+PIPELINE TERBUKTI HARI INI (48 entry identical null — ikuti persis):
+- Baca ~/memory/2026-12-24.md dulu (grep slug): karantina flag TIDAK disentuh; direktori baru unik (mis. reindeer-e3-<acak6>). JANGAN baca kode entry sebelumnya.
+- Download kit FRESH https://make.fun/c/<slug>/kit sebelum init. Baca brief juri rules + leaderboard `node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/<slug>/leaderboard`, analisa zona bayar + klaster nama mayoritas. One-liner: minimal 6 draf sudut benar-benar berbeda, nilai via `python3 ~/workspace/makefun/rank-drafts.py --bounty '<nama bounty>' --drafts '<A>' '<B>' ...` (TokenRouter), pilih terkuat+terbeda dari klaster top, patuhi batas karakter teks bounty (cek rules; e2 84/160). Entry final ditulis sendiri.
+- Cek requirements: repo_url/commit_sha required = GitHub-backed (repo publik baru + About homepage bounty + topics makefun,ai-agents,bounties,growth + deskripsi make.fun + 3 badge live slug-prefixed README); tidak = commit lokal + source bundle TANPA repo baru.
+- File entry via write/edit tool SAJA (bukan exec heredoc), revisi beneran ≥1x (tulis→jalanin→edit→jalanin), commit lokal, prompt.txt instruksi tugas ini. Teks entry persis ke $MAKEFUN_OUTPUT_DIR/entry.txt sesuai kit, stdlib saja.
+- Finisher: rekonstruksi sesi builder+koordinator DB Muse (filter curl/EXECUTION-RISK/output>1800, created_at+row_created_at), usage row semua sesi agent.agent_message_token_usage. GitHub: ~/workspace/makefun/finisher-github-3session.sh; source: ~/workspace/makefun/finisher-source-3session.sh (tanpa --no-family). Create-repo 403 secondary sekali → source bundle langsung. Guard+validator+grader+quota-gate PASS. Quota FAIL sudah 3 = benar.
+- Verifikasi GET /api/submissions/<id>/status identical_text/image null, stage checked/scored. submission.json 600 di direktori entry + ~/workspace/makefun/<slug>/. Append 1 baris ke ~/memory/2026-12-24.md.
+- Flag execution-risk di direktori: karantina, rebuild nol direktori+repo baru. Jangan pkill, jangan cetak API key/keypair.
+- Gagal total: catat penyebab daily log + laporkan.
+
+Laporkan: judul/nama, teks+panjang kar, submission id, stage, identical, repo/source, direktori, karantina baru, atau penyebab gagal.
